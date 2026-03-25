@@ -15,6 +15,6 @@ assignees: ''
  * [document what you know]
    
  ### Acceptance Criteria  
-**Given** [context]
-**When** [action]
-**Then** [outcome]
+**Given** [context]  
+ **When** [action]  
+ **Then** [outcome]
